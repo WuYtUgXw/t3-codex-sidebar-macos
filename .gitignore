@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.env*
+.lock
+*.plist
+theme-before.txt
+codex-sidebar.json
+*.log
